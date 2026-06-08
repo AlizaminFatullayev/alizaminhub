@@ -1,0 +1,13 @@
+.title-about{
+    font-size: 40px;
+    font-weight: 700;
+    color: #b9b9b9;
+    margin-bottom: 20px;
+}
+
+.desc-about{
+    font-size: 18px;
+    color: #ff0000;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
